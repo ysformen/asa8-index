@@ -1,5 +1,48 @@
 [
   {
+    "id": "FMcBPIfHnlY",
+    "snippet": {
+      "title": "R8 11/30 百田尚樹・有本香のニュース生放送　あさ8時！ 第963回",
+      "publishedAt": "2026-11-30T01:44:23Z",
+      "description": "ハッシュタグ→#あさ8\nニュースあさ８！ X(旧Twitter) https://twitter.com/News_Asa8\n日本保守党（公式）Conservative Party of Japan X(旧Twitter) https://twitter.com/hoshuto_jp\n\nポッドキャストでの視聴はこちらから\nhttps://music.youtube.com/playlist?list=PLzlx8N_uhu0KDhomzuMkydz46jczE5mDa&si=XhKKWzcuXCETIZLZ",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/FMcBPIfHnlY/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/FMcBPIfHnlY/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/FMcBPIfHnlY/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/FMcBPIfHnlY/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/FMcBPIfHnlY/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "fhd": {
+          "url": "https://i.ytimg.com/vi/FMcBPIfHnlY/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      }
+    },
+    "contentDetails": {
+      "duration": "PT1H34M54S"
+    }
+  },
+  {
     "id": "5rMbeLZU33Q",
     "snippet": {
       "title": "R8 11/27 百田尚樹・有本香のニュース生放送　あさ8時！ 第962回",
@@ -126,49 +169,6 @@
     },
     "contentDetails": {
       "duration": "PT1H50M12S"
-    }
-  },
-  {
-    "id": "FMcBPIfHnlY",
-    "snippet": {
-      "title": "R8 11/30 百田尚樹・有本香のニュース生放送　あさ8時！ 第963回",
-      "publishedAt": "2026-11-23T16:52:06Z",
-      "description": "ハッシュタグ→#あさ8\nニュースあさ８！ X(旧Twitter) https://twitter.com/News_Asa8\n日本保守党（公式）Conservative Party of Japan X(旧Twitter) https://twitter.com/hoshuto_jp\n\nポッドキャストでの視聴はこちらから\nhttps://music.youtube.com/playlist?list=PLzlx8N_uhu0KDhomzuMkydz46jczE5mDa&si=XhKKWzcuXCETIZLZ",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/FMcBPIfHnlY/default.jpg?v=6b046f38",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/FMcBPIfHnlY/mqdefault.jpg?v=6b046f38",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/FMcBPIfHnlY/hqdefault.jpg?v=6b046f38",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/FMcBPIfHnlY/sddefault.jpg?v=6b046f38",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/FMcBPIfHnlY/maxresdefault.jpg?v=6b046f38",
-          "width": 1280,
-          "height": 720
-        },
-        "fhd": {
-          "url": "https://i.ytimg.com/vi/FMcBPIfHnlY/fhddefault.jpg?v=6b046f38",
-          "width": 1920,
-          "height": 1080
-        }
-      }
-    },
-    "contentDetails": {
-      "duration": "P0D"
     }
   },
   {
