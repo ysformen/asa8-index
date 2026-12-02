@@ -1,5 +1,48 @@
 [
   {
+    "id": "9WVhT1tgoak",
+    "snippet": {
+      "title": "R8 12/2 【ゲスト：森下つよし】百田尚樹・有本香のニュース生放送　あさ8時！ 第965回",
+      "publishedAt": "2026-12-02T02:05:07Z",
+      "description": "ハッシュタグ→#あさ8\nニュースあさ８！ X(旧Twitter) https://twitter.com/News_Asa8\n日本保守党（公式）Conservative Party of Japan X(旧Twitter) https://twitter.com/hoshuto_jp\n\nポッドキャストでの視聴はこちらから\nhttps://music.youtube.com/playlist?list=PLzlx8N_uhu0KDhomzuMkydz46jczE5mDa&si=XhKKWzcuXCETIZLZ",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/9WVhT1tgoak/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/9WVhT1tgoak/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/9WVhT1tgoak/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/9WVhT1tgoak/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/9WVhT1tgoak/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "fhd": {
+          "url": "https://i.ytimg.com/vi/9WVhT1tgoak/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      }
+    },
+    "contentDetails": {
+      "duration": "PT1H59M44S"
+    }
+  },
+  {
     "id": "jvihBaVk6eQ",
     "snippet": {
       "title": "R8 12/1 百田尚樹・有本香のニュース生放送　あさ8時！ 第964回",
@@ -40,49 +83,6 @@
     },
     "contentDetails": {
       "duration": "PT1H20M54S"
-    }
-  },
-  {
-    "id": "9WVhT1tgoak",
-    "snippet": {
-      "title": "R8 12/2 百田尚樹・有本香のニュース生放送　あさ8時！ 第965回",
-      "publishedAt": "2026-12-01T00:31:48Z",
-      "description": "ハッシュタグ→#あさ8\nニュースあさ８！ X(旧Twitter) https://twitter.com/News_Asa8\n日本保守党（公式）Conservative Party of Japan X(旧Twitter) https://twitter.com/hoshuto_jp\n\nポッドキャストでの視聴はこちらから\nhttps://music.youtube.com/playlist?list=PLzlx8N_uhu0KDhomzuMkydz46jczE5mDa&si=XhKKWzcuXCETIZLZ",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/9WVhT1tgoak/default.jpg?v=6b0e1577",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/9WVhT1tgoak/mqdefault.jpg?v=6b0e1577",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/9WVhT1tgoak/hqdefault.jpg?v=6b0e1577",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/9WVhT1tgoak/sddefault.jpg?v=6b0e1577",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/9WVhT1tgoak/maxresdefault.jpg?v=6b0e1577",
-          "width": 1280,
-          "height": 720
-        },
-        "fhd": {
-          "url": "https://i.ytimg.com/vi/9WVhT1tgoak/fhddefault.jpg?v=6b0e1577",
-          "width": 1920,
-          "height": 1080
-        }
-      }
-    },
-    "contentDetails": {
-      "duration": "P0D"
     }
   },
   {
