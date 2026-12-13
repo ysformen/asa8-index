@@ -1,5 +1,48 @@
 [
   {
+    "id": "dE8yWIju3_s",
+    "snippet": {
+      "title": "R8 12/14 百田尚樹・有本香のニュース生放送　あさ8時！ 第971回",
+      "publishedAt": "2026-12-13T17:58:07Z",
+      "description": "ハッシュタグ→#あさ8\nニュースあさ８！ X(旧Twitter) https://twitter.com/News_Asa8\n日本保守党（公式）Conservative Party of Japan X(旧Twitter) https://twitter.com/hoshuto_jp\n\nポッドキャストでの視聴はこちらから\nhttps://music.youtube.com/playlist?list=PLzlx8N_uhu0KDhomzuMkydz46jczE5mDa&si=XhKKWzcuXCETIZLZ",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/dE8yWIju3_s/default.jpg?v=6b1edcb2",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/dE8yWIju3_s/mqdefault.jpg?v=6b1edcb2",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/dE8yWIju3_s/hqdefault.jpg?v=6b1edcb2",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/dE8yWIju3_s/sddefault.jpg?v=6b1edcb2",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/dE8yWIju3_s/maxresdefault.jpg?v=6b1edcb2",
+          "width": 1280,
+          "height": 720
+        },
+        "fhd": {
+          "url": "https://i.ytimg.com/vi/dE8yWIju3_s/fhddefault.jpg?v=6b1edcb2",
+          "width": 1920,
+          "height": 1080
+        }
+      }
+    },
+    "contentDetails": {
+      "duration": "P0D"
+    }
+  },
+  {
     "id": "jDVmAUK77Pk",
     "snippet": {
       "title": "R8 12/11【ゲスト：森下つよし】百田尚樹・有本香のニュース生放送　あさ8時！ 第970回",
@@ -2104,49 +2147,6 @@
     },
     "contentDetails": {
       "duration": "PT2H1M16S"
-    }
-  },
-  {
-    "id": "-LeuTFYVd5Y",
-    "snippet": {
-      "title": "R8 9/22【ゲスト：大河内元喜】百田尚樹・有本香のニュース生放送　あさ8時！ 第922回",
-      "publishedAt": "2026-09-22T02:01:32Z",
-      "description": "ハッシュタグ→#あさ8\nニュースあさ８！ X(旧Twitter) https://twitter.com/News_Asa8\n日本保守党（公式）Conservative Party of Japan X(旧Twitter) https://twitter.com/hoshuto_jp\n\nポッドキャストでの視聴はこちらから\nhttps://music.youtube.com/playlist?list=PLzlx8N_uhu0KDhomzuMkydz46jczE5mDa&si=XhKKWzcuXCETIZLZ\n\n00:05:41 熊本地震から約2ヶ月 現地の状況を大河内元喜氏が報告\n00:46:54 今日のニュースラインナップ\n00:49:05 ②イタリア、学校でのブルカ着用を禁止方針 メローニ首相\n00:53:05 ④高級メロンハウス侵入容疑で逮捕 警官が張り込み\n00:55:15 国民健康保険の納付率 全国平均と外国人の比較\n01:26:19 ⑦AIが通訳する時代、東京外国語大学の役割は\n01:33:37 ⑧生成AIで「デザイナー不要論」に杉山知之前学長の回答\n\n#熊本地震 #大河内元喜 #ボランティア #チームふじさん\n#移民のコスト #移民はもういらん #国保タダ乗り #識字率\n#東京外大 #ai #生成AI #デザイナー",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/-LeuTFYVd5Y/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/-LeuTFYVd5Y/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/-LeuTFYVd5Y/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/-LeuTFYVd5Y/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/-LeuTFYVd5Y/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        "fhd": {
-          "url": "https://i.ytimg.com/vi/-LeuTFYVd5Y/fhddefault.jpg",
-          "width": 1920,
-          "height": 1080
-        }
-      }
-    },
-    "contentDetails": {
-      "duration": "PT1H46M44S"
     }
   }
 ]
