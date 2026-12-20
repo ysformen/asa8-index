@@ -129,6 +129,49 @@
     }
   },
   {
+    "id": "xa88JQojwbA",
+    "snippet": {
+      "title": "R8 12/21 【ゲスト：島田洋一】百田尚樹・有本香のニュース生放送　あさ8時！ 第975回",
+      "publishedAt": "2026-12-14T14:54:35Z",
+      "description": "ハッシュタグ→#あさ8\nニュースあさ８！ X(旧Twitter) https://twitter.com/News_Asa8\n日本保守党（公式）Conservative Party of Japan X(旧Twitter) https://twitter.com/hoshuto_jp\n\nポッドキャストでの視聴はこちらから\nhttps://music.youtube.com/playlist?list=PLzlx8N_uhu0KDhomzuMkydz46jczE5mDa&si=XhKKWzcuXCETIZLZ",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/xa88JQojwbA/default.jpg?v=6b27f2de",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/xa88JQojwbA/mqdefault.jpg?v=6b27f2de",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/xa88JQojwbA/hqdefault.jpg?v=6b27f2de",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/xa88JQojwbA/sddefault.jpg?v=6b27f2de",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/xa88JQojwbA/maxresdefault.jpg?v=6b27f2de",
+          "width": 1280,
+          "height": 720
+        },
+        "fhd": {
+          "url": "https://i.ytimg.com/vi/xa88JQojwbA/fhddefault.jpg?v=6b27f2de",
+          "width": 1920,
+          "height": 1080
+        }
+      }
+    },
+    "contentDetails": {
+      "duration": "P0D"
+    }
+  },
+  {
     "id": "lG4IBXuUplA",
     "snippet": {
       "title": "R8 12/14 消費税減税法案可決成立！！参議院会館より生放送",
@@ -2104,49 +2147,6 @@
     },
     "contentDetails": {
       "duration": "PT1H44M6S"
-    }
-  },
-  {
-    "id": "q3Ly2sivxQg",
-    "snippet": {
-      "title": "R8 9/29【ゲスト：森 けんたろう】百田尚樹・有本香のニュース生放送　あさ8時！ 第927回",
-      "publishedAt": "2026-09-29T01:27:28Z",
-      "description": "ハッシュタグ→#あさ8\nニュースあさ８！ X(旧Twitter) https://twitter.com/News_Asa8\n日本保守党（公式）Conservative Party of Japan X(旧Twitter) https://twitter.com/hoshuto_jp\n\nポッドキャストでの視聴はこちらから\nhttps://music.youtube.com/playlist?list=PLzlx8N_uhu0KDhomzuMkydz46jczE5mDa&si=XhKKWzcuXCETIZLZ",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/q3Ly2sivxQg/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/q3Ly2sivxQg/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/q3Ly2sivxQg/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/q3Ly2sivxQg/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/q3Ly2sivxQg/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        "fhd": {
-          "url": "https://i.ytimg.com/vi/q3Ly2sivxQg/fhddefault.jpg",
-          "width": 1920,
-          "height": 1080
-        }
-      }
-    },
-    "contentDetails": {
-      "duration": "PT1H47M21S"
     }
   }
 ]
