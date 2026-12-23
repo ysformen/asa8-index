@@ -1,5 +1,48 @@
 [
   {
+    "id": "TuJ0R6BvQvY",
+    "snippet": {
+      "title": "R8 12/23 【ゲスト：森下つよし】百田尚樹・有本香のニュース生放送　あさ8時！ 第977回",
+      "publishedAt": "2026-12-23T01:56:43Z",
+      "description": "ハッシュタグ→#あさ8\nニュースあさ８！ X(旧Twitter) https://twitter.com/News_Asa8\n日本保守党（公式）Conservative Party of Japan X(旧Twitter) https://twitter.com/hoshuto_jp\n\nポッドキャストでの視聴はこちらから\nhttps://music.youtube.com/playlist?list=PLzlx8N_uhu0KDhomzuMkydz46jczE5mDa&si=XhKKWzcuXCETIZLZ\n\n00:01:09 番組開始〜今日は上皇陛下のお誕生日\n00:03:32 腐りっぷりが底なし福岡県議会\n00:08:02 今日のニュースラインナップ\n00:09:49 ①消費税減税は若いほど「評価」、18~39歳の59%\n　　　　②「本当に消費者喜ぶ制度か」自民・小渕優子氏、消費減税を疑問視\n　　　　資料 00:13:42 税収は1.44倍、所得の中央値は約2割減\n　　　　外国人労働者の増加と日本人の所得 00:46:58\n　　　　比例定数削減法案 01:01:31\n01:04:08 ⑧技能人材1万人、日本で就労へ ウズベキスタン移民庁長官明かす\n　　　　資料 01:06:39 特定技能の国籍別在留外国人数\n01:27:05 ⑤仙台の専門学校で「外国人100人乱闘」SNS炎上でお詫び\n01:41:00 20年前…中国人向け食材店で\n\n#有本香 #森下つよし #福岡県議会 #松尾統章\n#消費税減税 #小渕優子 #外国人問題 #森けんたろう #三村こづえ\n#移民はもういらん #移民のコスト #選挙制度改革法案 #比例定数削減",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/TuJ0R6BvQvY/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/TuJ0R6BvQvY/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/TuJ0R6BvQvY/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/TuJ0R6BvQvY/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/TuJ0R6BvQvY/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "fhd": {
+          "url": "https://i.ytimg.com/vi/TuJ0R6BvQvY/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      }
+    },
+    "contentDetails": {
+      "duration": "PT1H51M14S"
+    }
+  },
+  {
     "id": "oaatPceqrbM",
     "snippet": {
       "title": "R8 12/22 百田尚樹・有本香のニュース生放送　あさ8時！ 第976回",
@@ -83,49 +126,6 @@
     },
     "contentDetails": {
       "duration": "PT2H48S"
-    }
-  },
-  {
-    "id": "TuJ0R6BvQvY",
-    "snippet": {
-      "title": "R8 12/23 百田尚樹・有本香のニュース生放送　あさ8時！ 第977回",
-      "publishedAt": "2026-12-21T00:26:08Z",
-      "description": "ハッシュタグ→#あさ8\nニュースあさ８！ X(旧Twitter) https://twitter.com/News_Asa8\n日本保守党（公式）Conservative Party of Japan X(旧Twitter) https://twitter.com/hoshuto_jp\n\nポッドキャストでの視聴はこちらから\nhttps://music.youtube.com/playlist?list=PLzlx8N_uhu0KDhomzuMkydz46jczE5mDa&si=XhKKWzcuXCETIZLZ",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/TuJ0R6BvQvY/default.jpg?v=6b287223",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/TuJ0R6BvQvY/mqdefault.jpg?v=6b287223",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/TuJ0R6BvQvY/hqdefault.jpg?v=6b287223",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/TuJ0R6BvQvY/sddefault.jpg?v=6b287223",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/TuJ0R6BvQvY/maxresdefault.jpg?v=6b287223",
-          "width": 1280,
-          "height": 720
-        },
-        "fhd": {
-          "url": "https://i.ytimg.com/vi/TuJ0R6BvQvY/fhddefault.jpg?v=6b287223",
-          "width": 1920,
-          "height": 1080
-        }
-      }
-    },
-    "contentDetails": {
-      "duration": "P0D"
     }
   },
   {
