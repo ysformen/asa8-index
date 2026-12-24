@@ -1,5 +1,48 @@
 [
   {
+    "id": "QFESFYR1ppw",
+    "snippet": {
+      "title": "R8 12/25 百田尚樹・有本香のニュース生放送　あさ8時！ 第979回",
+      "publishedAt": "2026-12-24T13:12:32Z",
+      "description": "ハッシュタグ→#あさ8\nニュースあさ８！ X(旧Twitter) https://twitter.com/News_Asa8\n日本保守党（公式）Conservative Party of Japan X(旧Twitter) https://twitter.com/hoshuto_jp\n\nポッドキャストでの視聴はこちらから\nhttps://music.youtube.com/playlist?list=PLzlx8N_uhu0KDhomzuMkydz46jczE5mDa&si=XhKKWzcuXCETIZLZ",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/QFESFYR1ppw/default.jpg?v=6b2d1a9b",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/QFESFYR1ppw/mqdefault.jpg?v=6b2d1a9b",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/QFESFYR1ppw/hqdefault.jpg?v=6b2d1a9b",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/QFESFYR1ppw/sddefault.jpg?v=6b2d1a9b",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/QFESFYR1ppw/maxresdefault.jpg?v=6b2d1a9b",
+          "width": 1280,
+          "height": 720
+        },
+        "fhd": {
+          "url": "https://i.ytimg.com/vi/QFESFYR1ppw/fhddefault.jpg?v=6b2d1a9b",
+          "width": 1920,
+          "height": 1080
+        }
+      }
+    },
+    "contentDetails": {
+      "duration": "P0D"
+    }
+  },
+  {
     "id": "ERLUoes2SZU",
     "snippet": {
       "title": "R8 12/24 百田尚樹・有本香のニュース生放送　あさ8時！ 第978回",
@@ -2104,49 +2147,6 @@
     },
     "contentDetails": {
       "duration": "PT1H45M6S"
-    }
-  },
-  {
-    "id": "8oPgtjlxjwk",
-    "snippet": {
-      "title": "R8 10/5 【ゲスト：森けんたろう】百田尚樹・有本香のニュース生放送　あさ8時！ 第931回",
-      "publishedAt": "2026-10-05T02:17:56Z",
-      "description": "ハッシュタグ→#あさ8\nニュースあさ８！ X(旧Twitter) https://twitter.com/News_Asa8\n日本保守党（公式）Conservative Party of Japan X(旧Twitter) https://twitter.com/hoshuto_jp\n\nポッドキャストでの視聴はこちらから\nhttps://music.youtube.com/playlist?list=PLzlx8N_uhu0KDhomzuMkydz46jczE5mDa&si=XhKKWzcuXCETIZLZ\n\n今日のニュースラインナップ\n公明党新代表 岡本三成氏 在日韓国人3世の出自を公表\n⑧福岡県議会元議長が自民県議団幹部要求従い「600万円費用負担」\n②庁内で「クマ殺すな」と自称ユーチューバーが配信 カスハラ対策へ\n⑥データセンター「大量の重油貯蔵し火災懸念」住民・有識者団体\n①消費税減税で5日から与野党が国会論戦へ\n③立憲「党職員30人リストラ」に蓮舫も辻元も知らんぷり\n\n#岡本三成 #公明党\n#福岡県議会 #自民党 #政治腐敗 #お車代 #食事代 #ゴルフ代\n#ai #臨時国会 #簗農水大臣\n\n#移民はもういらん #移民のコスト",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/8oPgtjlxjwk/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/8oPgtjlxjwk/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/8oPgtjlxjwk/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/8oPgtjlxjwk/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/8oPgtjlxjwk/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        "fhd": {
-          "url": "https://i.ytimg.com/vi/8oPgtjlxjwk/fhddefault.jpg",
-          "width": 1920,
-          "height": 1080
-        }
-      }
-    },
-    "contentDetails": {
-      "duration": "PT1H48M39S"
     }
   }
 ]
